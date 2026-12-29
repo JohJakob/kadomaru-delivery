@@ -3,6 +3,21 @@
     <channel>
         <title>MAPO</title>
         <item>
+            <title>1.0.12</title>
+            <pubDate>Tue, 29 Dec 2026 11:56:31 +0100</pubDate>
+            <sparkle:version>42</sparkle:version>
+            <sparkle:shortVersionString>1.0.12</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://delivery.kadomaru.app/mapo/MAPO.zip" length="13608727" type="application/octet-stream" sparkle:edSignature="2gh1yaIFT+o69J7O4aA/NO4CTkRYOzipJXUqGrpvp+EC8x0BOlCeu0xCRjAVY6+t8pcKW7IHuMolpIhZVNGuCg=="/>
+            <description><![CDATA[
+							<h2>Fixes and Improvements</h2>
+                            <ul>
+                                <li>Settings and about windows can now be closed by pressing <kbd>esc</kbd> or <kbd>command</kbd> + <kbd>.</kbd></li>
+                                <li>Includes minor improvements and updates behind the scenes</li>
+                            </ul>
+							]]></description>
+        </item>
+        <item>
             <title>1.0.11</title>
             <pubDate>Wed, 28 Oct 2026 11:17:33 +0100</pubDate>
             <sparkle:version>41</sparkle:version>
@@ -34,25 +49,6 @@
                             <h2>New Features</h2>
 							<ul>
 								<li>Adds new icons and updates existing ones</li>
-							</ul>
-							]]></description>
-        </item>
-        <item>
-            <title>1.0.9</title>
-            <pubDate>Fri, 02 Oct 2026 10:28:47 +0200</pubDate>
-            <sparkle:version>39</sparkle:version>
-            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://delivery.kadomaru.app/mapo/MAPO.zip" length="13433328" type="application/octet-stream" sparkle:edSignature="0DceJ6NXuhJQQ01B7zVk8PncqqeEp8ZdtM2Fg0yY4HDaua3bMWR5WSRvqaz/RodunZnaf8GOEJyBtm62i3M/Dg=="/>
-            <description><![CDATA[
-                            <h2>New Features</h2>
-							<ul>
-								<li>Adds a new app icon</li>
-							</ul>
-							<h2>Fixes and Improvements</h2>
-							<ul>
-								<li>Fixes an issue where points of interest were incorrectly displayed as orphaned</li>
-								<li>Speeds up database loading</li>
 							</ul>
 							]]></description>
         </item>
